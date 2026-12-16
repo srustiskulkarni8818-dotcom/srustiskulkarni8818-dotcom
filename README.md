@@ -7,7 +7,7 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 Pursuing Computer Science and Engineering at Atria Institute of Technology, Bengaluru.
+- 🎓 Pursuing Computer Science  & Design Engineering at Atria Institute of Technology, Bengaluru.
 - 🌱 Exploring Artificial Intelligence, Machine Learning and Software Development.
 - 💡 Interested in solving real-world problems through technology.
 - 📚 Currently working on academic projects and research.
