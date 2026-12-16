@@ -39,8 +39,6 @@ Academic capstone project focused on practical problem-solving and software deve
 
 ---
 
-## 🛠️ Technologies I'm Exploring
-
 
 ## 🛠️ Technical Skills
 
