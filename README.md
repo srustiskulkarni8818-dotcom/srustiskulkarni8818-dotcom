@@ -29,7 +29,7 @@ A multi-station air quality analytics and machine learning platform for Bengalur
 
 **Technologies:** Python, Machine Learning, FastAPI, JavaScript
 
-[View Project Repository](https://github.com/syedzoran20-beep/BengaluruAQI)
+[View Final Project Repository](https://github.com/syedzoran20-beep/BengaluruAQI/tree/review-3-final)
 
 ### 💻 CDC Capstone Project
 
